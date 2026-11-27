@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "snapshot_id": "demo-2026-11-28",
+  "status": "demo",
+  "synced_at": "2026-11-28T01:45:00+08:00",
+  "data_range": {
+    "since": "2026-10-29",
+    "until": "2026-11-27",
+    "days": 30
+  },
+  "account": {
+    "id": null,
+    "name": "演示广告账户",
+    "currency": "USD",
+    "timezone": "Asia/Shanghai"
+  },
+  "source": {
+    "provider": "Meta Ads",
+    "transport": "MCP",
+    "is_demo": true
+  },
+  "daily": [
+    { "date": "2026-10-29", "spend": 2525.1, "impressions": 659683, "clicks": 9664, "conversions": 336, "revenue": 47071.63 },
+    { "date": "2026-10-30", "spend": 2602.42, "impressions": 792720, "clicks": 10718, "conversions": 409, "revenue": 48627.61 },
+    { "date": "2026-10-31", "spend": 2887.91, "impressions": 823827, "clicks": 10840, "conversions": 372, "revenue": 51148.71 },
+    { "date": "2026-11-01", "spend": 2972.36, "impressions": 805575, "clicks": 13320, "conversions": 596, "revenue": 70444.2 },
+    { "date": "2026-11-02", "spend": 2705.72, "impressions": 797935, "clicks": 12002, "conversions": 403, "revenue": 59126.71 },
+    { "date": "2026-11-03", "spend": 2613.1, "impressions": 691523, "clicks": 9391, "conversions": 426, "revenue": 57983.62 },
+    { "date": "2026-11-04", "spend": 2680.84, "impressions": 794833, "clicks": 12890, "conversions": 612, "revenue": 79165.89 },
+    { "date": "2026-11-05", "spend": 2614.99, "impressions": 788341, "clicks": 13174, "conversions": 601, "revenue": 81327.66 },
+    { "date": "2026-11-06", "spend": 2624.62, "impressions": 688414, "clicks": 9890, "conversions": 355, "revenue": 42739.78 },
+    { "date": "2026-11-07", "spend": 2847.6, "impressions": 754756, "clicks": 11070, "conversions": 462, "revenue": 59572.57 },
+    { "date": "2026-11-08", "spend": 2867.72, "impressions": 775647, "clicks": 11325, "conversions": 531, "revenue": 72981.2 },
+    { "date": "2026-11-09", "spend": 2593.38, "impressions": 696470, "clicks": 12100, "conversions": 408, "revenue": 52788.53 },
+    { "date": "2026-11-10", "spend": 2669.81, "impressions": 779584, "clicks": 12739, "conversions": 543, "revenue": 77804.06 },
+    { "date": "2026-11-11", "spend": 2641.44, "impressions": 717025, "clicks": 9459, "conversions": 343, "revenue": 43229.05 },
+    { "date": "2026-11-12", "spend": 2548.17, "impressions": 782658, "clicks": 14289, "conversions": 519, "revenue": 71447.18 },
+    { "date": "2026-11-13", "spend": 2584.73, "impressions": 790222, "clicks": 12448, "conversions": 441, "revenue": 55300.88 },
+    { "date": "2026-11-14", "spend": 2930.3, "impressions": 800373, "clicks": 13212, "conversions": 611, "revenue": 79419.01 },
+    { "date": "2026-11-15", "spend": 2856.02, "impressions": 885014, "clicks": 14210, "conversions": 462, "revenue": 55169.03 },
+    { "date": "2026-11-16", "spend": 2496.22, "impressions": 727329, "clicks": 12911, "conversions": 492, "revenue": 58993.67 },
+    { "date": "2026-11-17", "spend": 2520.85, "impressions": 780974, "clicks": 12632, "conversions": 600, "revenue": 86294.03 },
+    { "date": "2026-11-18", "spend": 2430.41, "impressions": 719489, "clicks": 12296, "conversions": 493, "revenue": 62120.34 },
+    { "date": "2026-11-19", "spend": 2526.3, "impressions": 670928, "clicks": 10472, "conversions": 405, "revenue": 59378.86 },
+    { "date": "2026-11-20", "spend": 2563.73, "impressions": 700332, "clicks": 11207, "conversions": 381, "revenue": 55389.34 },
+    { "date": "2026-11-21", "spend": 2896.03, "impressions": 796183, "clicks": 13402, "conversions": 554, "revenue": 67912.19 },
+    { "date": "2026-11-22", "spend": 2912.01, "impressions": 835656, "clicks": 14767, "conversions": 590, "revenue": 69630.12 },
+    { "date": "2026-11-23", "spend": 2572.41, "impressions": 671331, "clicks": 12469, "conversions": 572, "revenue": 81767.38 },
+    { "date": "2026-11-24", "spend": 2651.63, "impressions": 697103, "clicks": 12734, "conversions": 599, "revenue": 72221.19 },
+    { "date": "2026-11-25", "spend": 2784.99, "impressions": 733735, "clicks": 12887, "conversions": 567, "revenue": 69089.94 },
+    { "date": "2026-11-26", "spend": 2896.79, "impressions": 832798, "clicks": 12150, "conversions": 556, "revenue": 72665.94 },
+    { "date": "2026-11-27", "spend": 2967.0, "impressions": 851424, "clicks": 14797, "conversions": 509, "revenue": 64821.91 }
+  ],
+  "campaigns": [
+    { "id": "cmp_prospecting_broad", "name": "冷启动｜广泛人群", "status": "ACTIVE", "objective": "CONVERSIONS", "spend": 27534.76, "impressions": 7434385, "clicks": 107798, "conversions": 3988, "revenue": 510464.0 },
+    { "id": "cmp_creator_whitelist", "name": "创作者素材｜白名单", "status": "ACTIVE", "objective": "CONVERSIONS", "spend": 18626.46, "impressions": 5159529, "clicks": 77650, "conversions": 2981, "revenue": 392001.5 },
+    { "id": "cmp_retargeting_30d", "name": "再营销｜近 30 天访问", "status": "ACTIVE", "objective": "CONVERSIONS", "spend": 13767.38, "impressions": 3909935, "clicks": 60994, "conversions": 2427, "revenue": 327645.0 },
+    { "id": "cmp_lookalike_buyers", "name": "相似人群｜高价值买家", "status": "ACTIVE", "objective": "CONVERSIONS", "spend": 11337.84, "impressions": 3299311, "clicks": 53283, "conversions": 2195, "revenue": 304007.5 },
+    { "id": "cmp_search_interest", "name": "兴趣测试｜核心品类", "status": "PAUSED", "objective": "CONVERSIONS", "spend": 6478.77, "impressions": 1930673, "clicks": 32242, "conversions": 1373, "revenue": 194966.0 },
+    { "id": "cmp_ugc_new_angle", "name": "UGC 新角度｜素材测试", "status": "ACTIVE", "objective": "CONVERSIONS", "spend": 3239.38, "impressions": 988010, "clicks": 17043, "conversions": 749, "revenue": 108979.5 }
+  ]
+}
